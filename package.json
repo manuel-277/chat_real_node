@@ -1,0 +1,7 @@
+{
+  "name": "chat_real_node",
+  "version": "1.0.0",
+  "description": "Chat em Node.js",
+  "main": "server.js",
+  "dependencies": { "ws": "^8.17.0" }
+}
